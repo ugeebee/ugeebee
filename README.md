@@ -2,7 +2,7 @@
 <h3 align="center">DevOps-minded full-stack engineer — I build infra and ship products.</h3>
 
 <p align="center">
-  CS student @ BITS Pilani, Hyderabad · Co-founder @ Nanophyte Labs · Formerly @ NHPC (PRAYAS) & Bridge To BITS
+  Student @ BITS Pilani, Hyderabad · Co-founder @ Nanophyte Labs · Formerly @ NHPC (PRAYAS) & Bridge To BITS
 </p>
 
 <p align="center">
